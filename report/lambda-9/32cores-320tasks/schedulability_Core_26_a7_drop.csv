@@ -1,0 +1,4 @@
+Task ID,Job ID,Timed Job ID,Master,Arrival Time,Deadline,Duration,Start Time,End Time,Execution Time,Fault At,Drop At,Remaining Time
+245,1,3297,True,6000,12000,473,11379,11852,473,False,9085,0
+230,3,3335,True,18000,24000,473,23207,23837,630,False,23731,0
+245,3,3336,True,18000,24000,473,23379,23852,473,False,20905,0
